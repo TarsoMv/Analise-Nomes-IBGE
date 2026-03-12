@@ -33,3 +33,8 @@ pip install -r requirements.txt
 python src/extract_api.py
 python src/transform_data.py
 python src/analysis.py
+```
+
+## Google Colab 
+
+https://colab.research.google.com/drive/1_guK5ecks6Ppa8dMW4FmOX-i5MTsUvaY?usp=sharing
